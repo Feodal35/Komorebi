@@ -5,19 +5,19 @@ const products = [
   {
     id: '01',
     name: 'Shizuka',
-    notes: 'Quiet notes of dried plum, dark honey, and ancient cedarwood.',
+    notes: 'Dried plum, dark honey, and ancient cedarwood.',
     image: 'https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&q=80&w=600',
   },
   {
     id: '02',
     name: 'Komorebi',
-    notes: 'The house favorite. Bright citrus balanced by a silky chocolate finish.',
+    notes: 'Bright citrus balanced by a silky chocolate finish.',
     image: 'https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&q=80&w=600',
   },
   {
     id: '03',
     name: 'Moeru',
-    notes: 'Bold, volcanic earth tones with a lingering spice and smoke aroma.',
+    notes: 'Volcanic earth tones with a lingering spice.',
     image: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&q=80&w=800',
   }
 ];
@@ -32,8 +32,9 @@ export function Collection() {
   const yTransforms = [y1, y2, y3];
 
   return (
-    <section id="collection" ref={container} className="py-32 md:py-64 bg-espresso text-sand relative overflow-hidden">
-      <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-ink/10 to-transparent pointer-events-none" />
+    <section id="collection" ref={container} className="py-32 md:py-64 bg-espresso text-ink relative overflow-hidden">
+      <div className="absolute top-0 right-0 w-[40vw] h-[40vw] bg-gold/5 blur-[120px] rounded-full pointer-events-none" />
+      <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-ink/5 to-transparent pointer-events-none" />
       
       <div className="container mx-auto px-6 relative z-10">
         <div className="flex flex-col md:flex-row justify-between items-start mb-24 md:mb-40 gap-12">
@@ -43,7 +44,7 @@ export function Collection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
-              className="text-5xl md:text-7xl lg:text-[7vw] font-serif text-sand leading-[0.9] tracking-tighter"
+              className="text-6xl md:text-8xl lg:text-[8vw] font-serif text-ink-light leading-[0.8] tracking-tighter"
             >
               <span className="text-gold italic font-light">İmza</span><br/> Serisi
             </motion.h2>
@@ -54,7 +55,7 @@ export function Collection() {
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
               transition={{ delay: 0.4, duration: 1 }}
-              className="text-[10px] uppercase tracking-[0.2em] text-gold mb-6 relative pl-6"
+              className="text-[10px] uppercase tracking-[0.3em] text-gold mb-6 relative pl-6 font-medium"
             >
               <span className="absolute left-0 top-1/2 w-4 h-[1px] bg-gold -translate-y-1/2" />
               Özenle Seçilmiş Harmanlar
@@ -64,7 +65,7 @@ export function Collection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.6, duration: 1 }}
-              className="text-sm text-sand/70 font-light leading-relaxed"
+              className="text-sm text-ink-light/70 font-light leading-relaxed"
             >
               Üç farklı profil. Sıfır taviz. Kusursuz sıcaklık kontrolü ve sarsılmaz zamanla anlatılan bir köken hikayesi.
             </motion.p>
@@ -82,7 +83,7 @@ export function Collection() {
                 style={{ y: yTransforms[i] }}
                 className={`group flex flex-col relative ${marginTop} ${width}`}
               >
-                <div className="relative w-full aspect-[3/4] overflow-hidden mb-8 shadow-cinematic bg-ink">
+                <div className="relative w-full aspect-[3/4] overflow-hidden mb-8 shadow-cinematic bg-sand">
                   <motion.div 
                     initial={{ scale: 1.2, filter: 'blur(10px)' }}
                     whileInView={{ scale: 1, filter: 'blur(0px)' }}
@@ -96,25 +97,23 @@ export function Collection() {
                       className="w-full h-full object-cover opacity-80 mix-blend-luminosity group-hover:mix-blend-normal group-hover:scale-105 group-hover:opacity-100 transition-all duration-1000"
                     />
                   </motion.div>
-                  {/* Inner border frame */}
-                  <div className="absolute inset-4 border border-sand/10 opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none" />
                 </div>
                 
-                <div className="flex justify-between items-end">
+                <div className="flex justify-between items-end border-b border-ink/10 pb-4">
                   <div>
                     <p className="text-[9px] text-gold tracking-[0.3em] uppercase mb-3 font-medium">
                       Profil {product.id}
                     </p>
-                    <h3 className="text-3xl lg:text-4xl font-serif text-sand mb-2 group-hover:text-gold transition-colors duration-500">
+                    <h3 className="text-3xl lg:text-4xl font-serif text-ink-light mb-1 group-hover:text-gold transition-colors duration-500">
                       {product.name}
                     </h3>
                   </div>
-                  <span className="text-3xl font-light text-sand/10 group-hover:text-sand/30 transition-colors duration-500 font-serif -mb-1">
+                  <span className="text-4xl font-light text-ink/10 group-hover:text-gold/30 transition-colors duration-500 font-serif">
                     {product.id}
                   </span>
                 </div>
                 
-                <p className="text-xs text-sand/60 leading-relaxed max-w-[85%] font-light mt-4">
+                <p className="text-xs text-ink/60 leading-relaxed max-w-[85%] font-light mt-4">
                   {product.notes}
                 </p>
               </motion.div>

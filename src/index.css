@@ -5,26 +5,26 @@
   --font-serif: "Cormorant Garamond", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
   --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 
-  --color-sand: #F7F5F0;
-  --color-sand-dark: #EBE7E0;
-  --color-ink: #1A1A1A;
-  --color-ink-light: #2C2C2C;
-  --color-espresso: #2A2421;
-  --color-gold: #B89069;
+  --color-sand: #050505; /* Black */
+  --color-sand-dark: #0a0a0a; /* Dark gray */
+  --color-ink: #FFFFFF; /* White */
+  --color-ink-light: #E0E0E0; /* Light gray */
+  --color-espresso: #111111; /* Slightly lighter gray */
+  --color-gold: #9d8b70; /* Muted accent */
 }
 
 @layer utilities {
   .shadow-cinematic {
-    box-shadow: 0 40px 80px -20px rgba(26, 26, 26, 0.3), 0 20px 40px -15px rgba(26, 26, 26, 0.2);
+    box-shadow: 0 40px 80px -20px rgba(0, 0, 0, 0.8), 0 20px 40px -15px rgba(0, 0, 0, 0.6);
   }
   .shadow-soft {
-    box-shadow: 0 20px 50px -15px rgba(26, 26, 26, 0.1);
+    box-shadow: 0 20px 50px -15px rgba(0, 0, 0, 0.5);
   }
 }
 
 @layer base {
   body {
-    @apply bg-sand text-ink font-sans antialiased overflow-x-hidden;
+    @apply bg-sand text-ink-light font-sans antialiased overflow-x-hidden selection:bg-gold selection:text-sand;
   }
   
   h1, h2, h3, h4, h5, h6 {
@@ -48,3 +48,4 @@ html.lenis, html.lenis body {
 .lenis.lenis-smooth iframe {
   pointer-events: none;
 }
+
