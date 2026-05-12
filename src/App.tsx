@@ -6,6 +6,7 @@
 import SmoothScroll from './components/SmoothScroll';
 import { Nav } from './components/Nav';
 import { Hero } from './components/Hero';
+import { SignatureVisual } from './components/SignatureVisual';
 import { Substance } from './components/Substance';
 import { Collection } from './components/Collection';
 import { Origin } from './components/Origin';
@@ -20,6 +21,7 @@ export default function App() {
       <Nav />
       <main>
         <Hero />
+        <SignatureVisual />
         <Substance />
         <Collection />
         <Origin />

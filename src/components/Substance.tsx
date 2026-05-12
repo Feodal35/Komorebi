@@ -11,11 +11,14 @@ export function Substance() {
   const img2Y = useTransform(scrollYProgress, [0, 1], [50, -50]);
 
   return (
-    <section ref={container} className="relative py-32 md:py-64 w-full bg-sand-dark flex items-center justify-center overflow-hidden">
+    <section ref={container} className="relative py-32 md:py-64 w-full bg-sand-dark flex items-center justify-center overflow-hidden min-h-screen">
       {/* Subtle background text */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full text-center pointer-events-none z-0 overflow-hidden opacity-[0.03]">
-        <h2 className="text-[20vw] font-serif leading-none whitespace-nowrap text-ink-light">ATMOSFER</h2>
-      </div>
+      <motion.div 
+        style={{ y: useTransform(scrollYProgress, [0, 1], ['-20%', '20%']) }}
+        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full text-center pointer-events-none z-0 overflow-hidden opacity-[0.03]"
+      >
+        <h2 className="text-[35vw] font-serif leading-[0.7] whitespace-nowrap text-ink-light tracking-tighter mix-blend-overlay">ATMOSFER</h2>
+      </motion.div>
 
       <div className="container mx-auto px-6 relative z-10 w-full">
         <div className="flex flex-col md:flex-row items-center justify-between gap-16 md:gap-0">

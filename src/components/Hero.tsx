@@ -47,10 +47,10 @@ export function Hero() {
               className="text-[15vw] sm:text-[18vw] md:text-[22vw] font-serif text-ink-light leading-[0.7] tracking-tighter whitespace-nowrap drop-shadow-2xl"
             >
               <motion.span 
-                initial={{ y: "100%" }}
-                animate={{ y: 0 }}
-                transition={{ duration: 1.4, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
-                className="block"
+                initial={{ y: "120%", rotate: 10, filter: 'blur(20px)' }}
+                animate={{ y: 0, rotate: 0, filter: 'blur(0px)' }}
+                transition={{ duration: 1.8, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
+                className="block origin-bottom-left"
               >
                 Komo
               </motion.span>
@@ -70,10 +70,10 @@ export function Hero() {
               className="text-[15vw] sm:text-[18vw] md:text-[22vw] font-serif text-gold leading-[0.7] tracking-tighter whitespace-nowrap italic font-light drop-shadow-2xl"
             >
               <motion.span 
-                initial={{ y: "100%" }}
-                animate={{ y: 0 }}
-                transition={{ duration: 1.4, ease: [0.16, 1, 0.3, 1], delay: 0.3 }}
-                className="block"
+                initial={{ y: "120%", rotate: -10, filter: 'blur(20px)' }}
+                animate={{ y: 0, rotate: 0, filter: 'blur(0px)' }}
+                transition={{ duration: 1.8, ease: [0.16, 1, 0.3, 1], delay: 0.3 }}
+                className="block origin-bottom-right"
               >
                 rebi
               </motion.span>

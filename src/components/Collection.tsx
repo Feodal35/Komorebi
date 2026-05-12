@@ -40,11 +40,11 @@ export function Collection() {
         <div className="flex flex-col md:flex-row justify-between items-start mb-32 md:mb-56 gap-12 border-b border-ink/20 pb-12">
           <div className="md:w-[60%]">
             <motion.h2 
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
+              initial={{ opacity: 0, y: 40, filter: 'blur(20px)' }}
+              whileInView={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
               viewport={{ once: true, margin: "-100px" }}
-              transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
-              className="text-[12vw] md:text-[8vw] font-serif text-ink-light leading-[0.8] tracking-tighter"
+              transition={{ duration: 1.4, ease: [0.16, 1, 0.3, 1] }}
+              className="text-[15vw] md:text-[10vw] font-serif text-ink-light leading-[0.7] tracking-tighter"
             >
               <span className="text-gold italic font-light">İmza</span><br/> Serisi
             </motion.h2>

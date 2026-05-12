@@ -9,13 +9,16 @@ export function Origin() {
   });
 
   const text1Opacity = useTransform(scrollYProgress, [0, 0.15, 0.3], [0, 1, 0]);
-  const text1Y = useTransform(scrollYProgress, [0, 0.15, 0.3], [50, 0, -50]);
+  const text1Y = useTransform(scrollYProgress, [0, 0.15, 0.3], [100, 0, -100]);
+  const text1Blur = useTransform(scrollYProgress, [0, 0.15, 0.3], ['20px', '0px', '20px']);
 
   const text2Opacity = useTransform(scrollYProgress, [0.3, 0.45, 0.6], [0, 1, 0]);
-  const text2Y = useTransform(scrollYProgress, [0.3, 0.45, 0.6], [50, 0, -50]);
+  const text2Y = useTransform(scrollYProgress, [0.3, 0.45, 0.6], [100, 0, -100]);
+  const text2Blur = useTransform(scrollYProgress, [0.3, 0.45, 0.6], ['20px', '0px', '20px']);
 
   const text3Opacity = useTransform(scrollYProgress, [0.6, 0.75, 1], [0, 1, 1]);
-  const text3Y = useTransform(scrollYProgress, [0.6, 0.75, 1], [50, 0, 0]);
+  const text3Y = useTransform(scrollYProgress, [0.6, 0.75, 1], [100, 0, 0]);
+  const text3Blur = useTransform(scrollYProgress, [0.6, 0.75, 1], ['20px', '0px', '0px']);
   
   const img1Scale = useTransform(scrollYProgress, [0, 0.4], [1, 1.15]);
   const img1Opacity = useTransform(scrollYProgress, [0, 0.25, 0.35], [1, 1, 0]);
@@ -80,11 +83,11 @@ export function Origin() {
             
             {/* Story 1 */}
             <motion.div 
-              style={{ opacity: text1Opacity, y: text1Y }} 
+              style={{ opacity: text1Opacity, y: text1Y, filter: text1Blur }} 
               className="absolute inset-0 flex flex-col justify-center"
             >
-              <h2 className="text-5xl md:text-8xl font-serif text-ink-light leading-[0.9] tracking-tighter mb-8">
-                Yücelikte <br/><span className="text-gold italic font-light">Köksalmış.</span>
+              <h2 className="text-[12vw] md:text-[9vw] font-serif text-ink-light leading-[0.8] tracking-tighter mb-8">
+                Yücelikte <br/><span className="text-gold italic font-light drop-shadow-[0_0_30px_rgba(200,160,100,0.2)]">Köksalmış.</span>
               </h2>
               <p className="text-sm md:text-base text-ink-light/70 font-light max-w-md leading-relaxed">
                 Yolculuğumuz kavurma makinesinde değil, 1,850 metrede, sönmüş volkanik yamaçların sessiz sisinde başlar.
@@ -93,26 +96,26 @@ export function Origin() {
 
             {/* Story 2 */}
             <motion.div 
-              style={{ opacity: text2Opacity, y: text2Y }} 
+              style={{ opacity: text2Opacity, y: text2Y, filter: text2Blur }} 
               className="absolute inset-0 flex flex-col justify-center items-end text-right"
             >
-              <h2 className="text-5xl md:text-8xl font-serif text-ink-light leading-[0.9] tracking-tighter mb-8">
-                Zamanın <br/><span className="text-gold italic font-light">Meyvesi.</span>
+              <h2 className="text-[12vw] md:text-[9vw] font-serif text-ink-light leading-[0.8] tracking-tighter mb-8 pr-12 md:pr-0">
+                Zamanın <br/><span className="text-gold italic font-light drop-shadow-[0_0_30px_rgba(200,160,100,0.2)]">Meyvesi.</span>
               </h2>
-              <p className="text-sm md:text-base text-ink-light/70 font-light max-w-md leading-relaxed ml-auto">
+              <p className="text-sm md:text-base text-ink-light/70 font-light max-w-md leading-relaxed ml-auto pr-12 md:pr-0">
                 Yalnızca en olgun kirazlar tek tek seçilir. Makine yok, acele yok. İnsan eliyle, doğanın fısıldadığı hızda.
               </p>
             </motion.div>
 
             {/* Story 3 */}
             <motion.div 
-              style={{ opacity: text3Opacity, y: text3Y }} 
+              style={{ opacity: text3Opacity, y: text3Y, filter: text3Blur }} 
               className="absolute inset-0 flex flex-col justify-center"
             >
                <div className="border-l border-gold pl-8 md:pl-12 relative">
                  <div className="absolute top-0 left-0 w-2 h-2 bg-gold -translate-x-[4.5px] rounded-full" />
-                 <h2 className="text-4xl md:text-6xl font-serif text-ink-light leading-[1.0] tracking-tighter mb-6">
-                   Ateşle <br/><span className="text-gold italic font-light">Kutsanmış.</span>
+                 <h2 className="text-[11vw] md:text-[8vw] font-serif text-ink-light leading-[0.8] tracking-tighter mb-6">
+                   Ateşle <br/><span className="text-gold italic font-light drop-shadow-[0_0_30px_rgba(200,160,100,0.2)]">Kutsanmış.</span>
                  </h2>
                  <p className="text-sm md:text-base text-ink-light/70 font-light max-w-md leading-relaxed mb-12">
                    Güneş altında kuruyan çekirdekler, hassas ateşin şefkatiyle ruhunu bulur. Her parti, kendi kaderini yazar.
