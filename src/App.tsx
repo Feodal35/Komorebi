@@ -16,6 +16,7 @@ import { Footer } from './components/Footer';
 export default function App() {
   return (
     <SmoothScroll>
+      <div className="bg-grain" />
       <Nav />
       <main>
         <Hero />

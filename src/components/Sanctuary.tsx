@@ -7,6 +7,7 @@ export function Sanctuary() {
 
   const img1Y = useTransform(scrollYProgress, [0, 1], [0, -100]);
   const img2Y = useTransform(scrollYProgress, [0, 1], [100, -80]);
+  const textY = useTransform(scrollYProgress, [0, 1], [150, -150]);
 
   return (
     <section id="sanctuary" ref={container} className="py-32 md:py-64 bg-sand-dark text-ink-light relative overflow-hidden">
@@ -66,26 +67,27 @@ export function Sanctuary() {
         <div className="flex flex-col md:flex-row gap-16 md:gap-8 items-start relative mt-32 md:mt-0">
            <motion.div 
              style={{ y: img2Y }}
-             className="w-full md:w-[45%] md:ml-auto aspect-[3/4] shadow-cinematic overflow-hidden relative z-10 border border-ink/5 bg-sand"
+             className="w-full md:w-[45%] md:ml-auto aspect-[3/4] shadow-cinematic overflow-hidden relative z-10 border border-ink/5 bg-[#0a0808]"
            >
              <img 
                src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&q=80&w=800" 
                alt="Quiet corner" 
-               className="w-full h-full object-cover filter brightness-[0.5] contrast-[1.2] grayscale-[0.3]"
+               className="w-full h-full object-cover filter brightness-[0.4] contrast-[1.2] grayscale-[0.3]"
              />
            </motion.div>
            
            {/* Asymmetrical large typo crossing over */}
            <motion.div 
+             style={{ y: textY }}
              initial={{ opacity: 0 }}
              whileInView={{ opacity: 1 }}
              viewport={{ once: true }}
              transition={{ duration: 1, delay: 0.5 }}
-             className="absolute md:top-1/3 left-0 md:left-[5%] w-full md:w-[70%] z-20 pointer-events-none mix-blend-difference text-ink bottom-10 md:bottom-auto"
+             className="absolute md:top-1/4 left-0 md:left-[5%] w-full md:w-[70%] z-20 pointer-events-none mix-blend-difference text-ink bottom-10 md:bottom-auto"
            >
-             <h3 className="text-[14vw] md:text-[8vw] font-serif leading-[0.8] tracking-tighter drop-shadow-xl md:drop-shadow-none">
-               <span className="block">Kavurmanın</span>
-               <span className="block ml-12 md:ml-[15%]">kalbini</span>
+             <h3 className="text-[16vw] md:text-[9vw] font-serif leading-[0.8] tracking-tighter drop-shadow-xl md:drop-shadow-none">
+               <span className="block italic text-gold font-light">Sığınağın</span>
+               <span className="block md:ml-[15%]">kalbini</span>
                <span className="block">ziyaret edin.</span>
              </h3>
            </motion.div>
@@ -106,10 +108,10 @@ export function Sanctuary() {
               e.preventDefault();
               document.getElementById('footer')?.scrollIntoView({ behavior: 'smooth' });
             }}
-            className="inline-block relative group overflow-hidden border border-ink/20 px-12 py-5 text-[10px] tracking-[0.2em] uppercase text-ink-light hover:text-sand transition-colors duration-500 bg-sand backdrop-blur-md"
+            className="inline-block relative group overflow-hidden border border-ink/20 px-12 py-5 text-[10px] tracking-[0.2em] uppercase text-ink-light hover:text-sand transition-colors duration-500 bg-sand/5 backdrop-blur-md"
           >
-            <span className="relative z-10 font-medium">Konum Bul</span>
-            <div className="absolute inset-0 bg-ink translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-[0.16,1,0.3,1] z-0" />
+            <span className="relative z-10 font-medium tracking-widest">Konum Bul</span>
+            <div className="absolute inset-0 bg-gold translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-[0.16,1,0.3,1] z-0" />
           </a>
         </motion.div>
 
