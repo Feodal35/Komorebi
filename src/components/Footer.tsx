@@ -1,7 +1,23 @@
+import React, { useState } from 'react';
+import { LegalModal } from './LegalModal';
+
 export function Footer() {
+  const [modalState, setModalState] = useState<{ isOpen: boolean; type: 'privacy' | 'terms' | null }>({
+    isOpen: false,
+    type: null,
+  });
+
+  const openModal = (type: 'privacy' | 'terms') => {
+    setModalState({ isOpen: true, type });
+  };
+
+  const closeModal = () => {
+    setModalState({ ...modalState, isOpen: false });
+  };
+
   return (
-    <footer id="footer" className="bg-sand-dark pt-32 pb-16 px-8 text-ink-light border-t border-ink/5">
-      <div className="container mx-auto max-w-7xl">
+    <footer id="footer" className="bg-sand-dark pt-32 pb-16 px-8 text-ink-light border-t border-ink/5 relative">
+      <div className="container mx-auto max-w-7xl relative z-10">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-16 md:gap-8 mb-32">
           <div className="col-span-1 md:col-span-2">
             <h2 className="text-4xl lg:text-5xl font-serif mb-6 tracking-tight text-ink-light">Komorebi Roast</h2>
@@ -29,11 +45,13 @@ export function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-ink/10 text-[10px] uppercase tracking-widest text-ink-light/30">
            <p>© 2026 Komorebi Roast</p>
            <div className="flex gap-8 mt-4 md:mt-0">
-             <a href="#" className="hover:text-ink-light transition-colors">Gizlilik</a>
-             <a href="#" className="hover:text-ink-light transition-colors">Şartlar</a>
+             <button onClick={() => openModal('privacy')} className="hover:text-ink-light transition-colors uppercase tracking-widest text-[10px]">Gizlilik</button>
+             <button onClick={() => openModal('terms')} className="hover:text-ink-light transition-colors uppercase tracking-widest text-[10px]">Şartlar</button>
            </div>
         </div>
       </div>
+      
+      <LegalModal isOpen={modalState.isOpen} onClose={closeModal} type={modalState.type} />
     </footer>
   );
 }
