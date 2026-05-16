@@ -17,46 +17,52 @@ export function Hero() {
   const subtitleY = useTransform(scrollYProgress, [0, 1], [0, 150]);
 
   return (
-    <section id="ritual" ref={container} className="relative h-[250vh] w-full bg-sand">
+    <section id="ritual" ref={container} className="relative h-[250vh] w-full bg-[#0a0908]">
       <div className="sticky top-0 h-screen w-full flex flex-col items-center justify-center overflow-hidden">
         
-        {/* Immersive Background */}
+        {/* Immersive Background Layer */}
         <motion.div 
           style={{ scale: bgScale, opacity: bgOpacity }}
           className="absolute inset-0 w-full h-full z-0"
         >
           <img 
-            src="https://images.unsplash.com/photo-1620189507195-68309c04c4d0?auto=format&fit=crop&q=80&w=2400" 
-            alt="Coffee ritual" 
-            className="w-full h-full object-cover filter brightness-[0.3] contrast-[1.2] grayscale-[0.2]"
+            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=2400" 
+            alt="Coffee ritual atmosphere" 
+            className="w-full h-full object-cover filter brightness-[0.4] contrast-[1.2] saturate-[0.8]"
           />
-          {/* Vignette & Gradients */}
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_transparent_0%,_#050505_100%)] opacity-80" />
-          <div className="absolute inset-0 bg-gradient-to-t from-sand via-transparent to-transparent opacity-90" />
+          {/* Layered overlays for depth and mystery */}
+          <div className="absolute inset-0 bg-gradient-to-b from-[#0a0908]/90 via-transparent to-[#0a0908] z-10" />
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,_transparent_0%,_#0a0908_100%)] opacity-60 z-10" />
         </motion.div>
 
-        {/* Ambient Lights */}
-        <div className="absolute top-0 right-0 w-[40vw] h-[40vw] bg-gold/10 blur-[150px] rounded-full pointer-events-none z-0" />
-        <div className="absolute bottom-10 left-10 w-[50vw] h-[50vw] bg-espresso/50 blur-[150px] rounded-full pointer-events-none z-0" />
+        {/* Cinematic Particles/Mist Effect (CSS based for performance) */}
+        <div className="absolute inset-0 z-10 pointer-events-none overflow-hidden mix-blend-screen opacity-20">
+          <div className="absolute top-[-10%] left-[-10%] w-[120%] h-[120%] bg-[url('https://grainy-gradients.vercel.app/noise.svg')] animate-pulse opacity-40 scale-150 rotate-12" />
+        </div>
 
-        {/* Floating Typography Sequence */}
-          <div className="relative mb-12">
+        {/* Ambient Floating Glows */}
+        <div className="absolute top-1/4 right-[5%] w-[40vw] h-[40vw] bg-gold/5 blur-[120px] rounded-full pointer-events-none z-10" />
+        <div className="absolute bottom-1/4 left-[5%] w-[30vw] h-[30vw] bg-espresso/40 blur-[100px] rounded-full pointer-events-none z-10" />
+
+        {/* Main Brand Title - Cinematic Reveal */}
+        <div className="relative z-30 flex flex-col items-center justify-center pointer-events-none px-6">
+          <div className="relative overflow-hidden pt-12">
             <h1 
-              className="text-[18vw] md:text-[14vw] font-serif text-ink-light leading-[0.75] tracking-[-0.04em] flex flex-col md:flex-row items-center justify-center mix-blend-difference"
+              className="text-[20vw] md:text-[16vw] font-serif text-ink-light leading-[0.75] tracking-tightest flex flex-col md:flex-row items-center justify-center mix-blend-difference"
             >
               <motion.span 
-                initial={{ y: "100%", rotate: 5, filter: 'blur(20px)' }}
-                animate={{ y: 0, rotate: 0, filter: 'blur(0px)' }}
-                transition={{ duration: 2, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
+                initial={{ y: "110%", rotate: 8, filter: 'blur(30px)', opacity: 0 }}
+                animate={{ y: 0, rotate: 0, filter: 'blur(0px)', opacity: 1 }}
+                transition={{ duration: 2.2, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
                 className="block origin-bottom-left"
               >
                 Komo
               </motion.span>
               <motion.span 
-                initial={{ y: "100%", rotate: -5, filter: 'blur(20px)' }}
-                animate={{ y: 0, rotate: 0, filter: 'blur(0px)' }}
-                transition={{ duration: 2.2, ease: [0.16, 1, 0.3, 1], delay: 0.3 }}
-                className="block text-gold italic font-light origin-bottom-right md:-ml-[2vw] drop-shadow-[0_0_50px_rgba(197,163,107,0.3)]"
+                initial={{ y: "110%", rotate: -8, filter: 'blur(30px)', opacity: 0 }}
+                animate={{ y: 0, rotate: 0, filter: 'blur(0px)', opacity: 1 }}
+                transition={{ duration: 2.4, ease: [0.16, 1, 0.3, 1], delay: 0.4 }}
+                className="block text-gold italic font-light origin-bottom-right md:-ml-[2.5vw] drop-shadow-[0_0_80px_rgba(197,163,107,0.5)]"
               >
                 rebi
               </motion.span>
@@ -66,67 +72,69 @@ export function Hero() {
                style={{ opacity: elementsOpacity }}
                initial={{ scaleX: 0 }} 
                animate={{ scaleX: 1 }} 
-               transition={{ duration: 2, delay: 1, ease: [0.16, 1, 0.3, 1] }} 
-               className="absolute -bottom-6 left-1/2 -translate-x-1/2 w-48 h-[1px] bg-gradient-to-r from-transparent via-gold to-transparent" 
+               transition={{ duration: 2.8, delay: 1.2, ease: [0.16, 1, 0.3, 1] }} 
+               className="absolute top-full left-1/2 -translate-x-1/2 w-48 md:w-96 h-[1px] bg-gradient-to-r from-transparent via-gold to-transparent mt-4 opacity-40" 
             />
           </div>
+        </div>
 
-        {/* Overlay Content */}
+        {/* Narrative Subtext Reveal */}
         <motion.div 
           style={{ opacity: elementsOpacity, y: subtitleY }}
-          className="relative z-20 flex flex-col items-center mt-[45vh] md:mt-[50vh] text-center px-4"
+          className="relative z-30 flex flex-col items-center mt-32 text-center max-w-xl px-10"
         >
-          <motion.p 
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1.2, delay: 1.2, ease: [0.16, 1, 0.3, 1] }}
-            className="text-[10px] md:text-[11px] uppercase tracking-[0.4em] text-gold/90 font-medium mb-6"
-          >
-            Sınırlı Üretim • Hassas Zanaat
-          </motion.p>
+          <div className="overflow-hidden mb-8">
+            <motion.p 
+              initial={{ y: "100%" }}
+              animate={{ y: 0 }}
+              transition={{ duration: 1.5, delay: 1.6, ease: [0.16, 1, 0.3, 1] }}
+              className="text-[10px] md:text-[13px] uppercase tracking-[0.5em] text-gold font-bold"
+            >
+              Crafted in Silence
+            </motion.p>
+          </div>
           
           <motion.p 
              initial={{ opacity: 0 }}
              animate={{ opacity: 1 }}
-             transition={{ duration: 1.5, delay: 1.4 }}
-             className="text-xs md:text-sm text-ink-light/60 font-light leading-relaxed max-w-[320px] md:max-w-md mx-auto mb-12"
+             transition={{ duration: 2, delay: 2 }}
+             className="text-xs md:text-lg text-ink-light/40 font-light leading-relaxed mb-16 italic"
            >
-             Ağaçların arasındaki sessiz boşlukla tanımlanan kahveyi deneyimleyin. 
-             Japon zanaatkârlığının disipliniyle elde kavrulmuştur.
+             "Every bean begins a journey. Every cup holds a ritual."
            </motion.p>
 
            <motion.a 
              href="#collection" 
-             initial={{ opacity: 0, scale: 0.95 }}
-             animate={{ opacity: 1, scale: 1 }}
-             transition={{ duration: 1.2, delay: 1.6, ease: [0.16, 1, 0.3, 1] }}
+             initial={{ opacity: 0, y: 30 }}
+             animate={{ opacity: 1, y: 0 }}
+             transition={{ duration: 1.5, delay: 2.2, ease: [0.16, 1, 0.3, 1] }}
              onClick={(e) => {
                e.preventDefault();
                document.getElementById('collection')?.scrollIntoView({ behavior: 'smooth' });
              }}
-             className="relative group overflow-hidden border border-gold/40 px-12 py-5 text-[10px] tracking-[0.2em] uppercase text-ink-light hover:text-sand transition-colors duration-500 bg-sand/20 backdrop-blur-xl"
+             className="group relative px-14 py-6 border border-gold/20 backdrop-blur-md overflow-hidden bg-espresso shadow-cinematic transition-all duration-700 hover:border-gold/60"
            >
-             <span className="relative z-10 font-medium tracking-widest">Yolculuğa Başla</span>
-             <div className="absolute inset-0 bg-gold translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-[0.16,1,0.3,1] z-0" />
+             <span className="relative z-10 text-[9px] md:text-[11px] uppercase tracking-[0.4em] text-ink-light font-bold">Discover The Alchemy</span>
+             <div className="absolute inset-0 bg-gold/10 scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-1000 ease-out z-0" />
            </motion.a>
         </motion.div>
 
-        {/* Scroll Indicator */}
+        {/* Cinematic Scroll indicator */}
         <motion.div 
           style={{ opacity: elementsOpacity }}
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          transition={{ delay: 2.2, duration: 1 }}
-          className="absolute bottom-10 w-full flex justify-center text-ink-light/40 z-20 overflow-hidden pointer-events-none"
+          transition={{ delay: 2.8, duration: 1.5 }}
+          className="absolute bottom-16 left-1/2 -translate-x-1/2 flex flex-col items-center gap-6 z-40"
         >
-           <div className="flex flex-col items-center gap-4">
-             <span className="text-[8px] uppercase tracking-[0.3em] font-medium text-gold/60">Keşfet</span>
+          <span className="text-[9px] uppercase tracking-[0.5em] text-gold/30 font-bold">Scroll Down</span>
+          <div className="relative w-[1px] h-20 bg-white/5 overflow-hidden">
              <motion.div 
-                animate={{ y: [0, 15, 0], opacity: [0.3, 1, 0.3] }}
-                transition={{ repeat: Infinity, duration: 2.5, ease: "easeInOut" }}
-                className="w-[1px] h-16 bg-gold"
+               animate={{ y: ["-100%", "100%"] }}
+               transition={{ duration: 2.5, repeat: Infinity, ease: "easeInOut" }}
+               className="w-full h-1/2 bg-gold shadow-[0_0_10px_gold]"
              />
-           </div>
+          </div>
         </motion.div>
       </div>
     </section>

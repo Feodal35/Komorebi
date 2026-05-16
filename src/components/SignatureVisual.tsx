@@ -34,33 +34,39 @@ export function SignatureVisual() {
   const overlayOpacity = useTransform(scrollYProgress, [0.85, 1], [0, 1]);
 
   return (
-    <section ref={container} className="h-[400vh] bg-sand relative -mt-[100vh]">
-      <motion.div style={{ opacity: containerOpacity }} className="sticky top-0 h-screen w-full overflow-hidden flex items-center justify-center bg-[#050505]">
+    <section ref={container} className="h-[400vh] bg-[#0a0908] relative -mt-[100vh]">
+      <motion.div style={{ opacity: containerOpacity }} className="sticky top-0 h-screen w-full overflow-hidden flex items-center justify-center bg-[#0a0908]">
         
-        {/* Cinematic Backdrop */}
+        {/* Cinematic Backdrop with Parallax */}
         <motion.div style={{ scale: bgScale }} className="absolute inset-0 w-full h-full pointer-events-none z-0">
            <img 
-              src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&q=80&w=2400"
-              alt="Cinematic background"
-              className="w-full h-full object-cover filter brightness-[0.1] contrast-[1.5] sepia-[0.3]"
+              src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&q=80&w=2400"
+              alt="Cinematic coffee background"
+              className="w-full h-full object-cover filter brightness-[0.15] contrast-[1.4] saturate-[0.6]"
            />
-           <div className="absolute inset-0 bg-[#050505]/80 mix-blend-multiply" />
+           <div className="absolute inset-0 bg-gradient-to-tr from-[#0a0908] via-transparent to-[#0a0908] opacity-80" />
+           <div className="absolute inset-0 bg-[#0a0908]/40 mix-blend-multiply" />
         </motion.div>
 
-        {/* Cinematic Rings */}
+        {/* Cinematic Atmospheric Particles Overlay */}
+        <div className="absolute inset-0 z-10 pointer-events-none opacity-30 mix-blend-screen">
+           <div className="w-full h-full bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-40 animate-pulse" />
+        </div>
+
+        {/* Harmonic Rings of Time */}
         <motion.div 
           style={{ scale: ringScale1, opacity: ringOpacity }}
-          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[40vw] h-[40vw] border border-gold/30 rounded-full pointer-events-none z-0"
+          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[40vw] h-[40vw] border border-gold/30 rounded-full pointer-events-none z-0 blur-[2px]"
         />
         <motion.div 
           style={{ scale: ringScale2, opacity: ringOpacity }}
-          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[60vw] h-[60vw] border border-gold/10 rounded-full pointer-events-none z-0"
+          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[60vw] h-[60vw] border border-gold/10 rounded-full pointer-events-none z-0 blur-[4px]"
         />
 
         {/* Ambient background light */}
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[80vw] h-[80vw] bg-gold/5 blur-[150px] rounded-full pointer-events-none z-0" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[80vw] h-[80vw] bg-gold/[0.03] blur-[180px] rounded-full pointer-events-none z-0" />
 
-        {/* The Core Visual */}
+        {/* The Soul Visual (The Core) */}
         <motion.div 
           style={{ 
             scale: scaleCore, 
@@ -68,50 +74,61 @@ export function SignatureVisual() {
             filter: blurCore,
             opacity: opacityCore
           }}
-          className="absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none z-10"
+          className="absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none z-20"
         >
-          <div className="w-[70vw] h-[70vw] md:w-[45vw] md:h-[45vw] rounded-full overflow-hidden shadow-[0_0_150px_rgba(200,160,100,0.15)] border border-gold/5">
-            <img 
-              src="https://images.unsplash.com/photo-1611162458324-aae1eb4129a4?auto=format&fit=crop&q=80&w=1600" 
-              alt="The Core" 
-              className="w-full h-full object-cover mix-blend-luminosity filter brightness-[0.7] contrast-[1.5]"
+          <div className="relative w-[75vw] h-[75vw] md:w-[45vw] md:h-[45vw]">
+            <div className="w-full h-full rounded-full overflow-hidden shadow-[0_0_150px_rgba(197,163,107,0.2)] border border-white/5 relative">
+              <img 
+                src="https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&q=80&w=1600" 
+                alt="The Core" 
+                className="w-full h-full object-cover mix-blend-luminosity filter brightness-[0.8] contrast-[1.4] sepia-[0.1]"
+              />
+              <div className="absolute inset-0 bg-gradient-to-tr from-black/80 via-transparent to-transparent opacity-80" />
+            </div>
+            
+            {/* Spinning Ritual Border */}
+            <motion.div 
+              animate={{ rotate: 360 }}
+              transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
+              className="absolute -inset-4 border border-dashed border-gold/20 rounded-full"
             />
-            <div className="absolute inset-0 bg-gradient-to-tr from-[#050505]/60 to-transparent mix-blend-overlay" />
           </div>
         </motion.div>
 
-        {/* Text Sequence 1 */}
+        {/* Journey Text Sequence 1 */}
         <motion.div 
           style={{ y: yText1, opacity: opacityText1, filter: blurText1, scale: scaleText1 }}
-          className="absolute inset-0 flex flex-col items-center justify-center z-20 text-center pointer-events-none px-6"
+          className="absolute inset-0 flex flex-col items-center justify-center z-30 text-center pointer-events-none px-6"
         >
-          <div className="bg-[#050505]/60 backdrop-blur-xl px-12 py-16 border border-gold/20 rounded-full flex flex-col items-center justify-center aspect-square w-[100vw] sm:w-[90vw] md:w-[45vw] max-w-[550px] shadow-2xl">
-             <p className="text-[10px] sm:text-[11px] uppercase tracking-[0.5em] font-medium text-gold mb-8">Öz'e İniş</p>
-             <h2 className="text-[12vw] md:text-[6vw] font-serif text-ink-light leading-[0.8] tracking-tighter">
-               Zamanın <br/>
-               <span className="italic font-light text-gold text-[14vw] md:text-[8vw] drop-shadow-[0_0_30px_rgba(200,160,100,0.2)]">Sıfır</span> <br /> Noktası
+          <div className="bg-[#0a0908]/60 backdrop-blur-3xl px-12 py-20 border border-white/10 rounded-full flex flex-col items-center justify-center aspect-square w-[100vw] sm:w-[90vw] md:w-[50vw] max-w-[600px] shadow-[0_100px_100px_-50px_rgba(0,0,0,0.8)] border-t border-white/20">
+             <span className="text-[10px] sm:text-[12px] uppercase tracking-[0.6em] font-bold text-gold mb-12 opacity-80">Phase I: The Origin</span>
+             <h2 className="text-[14vw] md:text-[7vw] font-serif text-ink leading-[0.8] tracking-tightest">
+               Silence <br/>
+               <span className="italic font-light text-gold text-[16vw] md:text-[9vw] drop-shadow-[0_0_50px_rgba(197,163,107,0.4)]">Defined.</span>
              </h2>
+             <div className="w-16 h-[1px] bg-gold/40 mt-12" />
           </div>
         </motion.div>
 
-        {/* Text Sequence 2 */}
+        {/* Journey Text Sequence 2 */}
         <motion.div 
           style={{ y: yText2, opacity: opacityText2, filter: blurText2, scale: scaleText2 }}
-          className="absolute inset-0 flex flex-col items-center justify-center z-20 text-center pointer-events-none px-6"
+          className="absolute inset-0 flex flex-col items-center justify-center z-30 text-center pointer-events-none px-6"
         >
-          <div className="bg-[#050505]/60 backdrop-blur-xl px-12 py-16 border border-gold/20 rounded-full flex flex-col items-center justify-center aspect-square w-[100vw] sm:w-[90vw] md:w-[45vw] max-w-[550px] shadow-2xl">
-            <p className="text-[10px] sm:text-[11px] uppercase tracking-[0.5em] font-medium text-gold mb-8">Simya</p>
-            <h2 className="text-[11vw] md:text-[5vw] font-serif text-ink-light leading-[0.8] tracking-tighter">
-              Her Çekirdek <br/>
-              <span className="italic font-light text-gold text-[13vw] md:text-[7vw] drop-shadow-[0_0_30px_rgba(200,160,100,0.2)]">Kendi İçinde</span> <br/> Bir Evren
+          <div className="bg-[#0a0908]/60 backdrop-blur-3xl px-12 py-20 border border-white/10 rounded-full flex flex-col items-center justify-center aspect-square w-[100vw] sm:w-[90vw] md:w-[50vw] max-w-[600px] shadow-[0_100px_100px_-50px_rgba(0,0,0,0.8)] border-t border-white/20">
+            <span className="text-[10px] sm:text-[12px] uppercase tracking-[0.6em] font-bold text-gold mb-12 opacity-80">Phase II: The Soul</span>
+            <h2 className="text-[12vw] md:text-[6.5vw] font-serif text-ink leading-[0.8] tracking-tightest">
+               Crafted <br/>
+               <span className="italic font-light text-gold text-[15vw] md:text-[8.5vw] drop-shadow-[0_0_50px_rgba(197,163,107,0.4)]">By Fire.</span>
             </h2>
+            <div className="w-16 h-[1px] bg-gold/40 mt-12" />
           </div>
         </motion.div>
 
-        {/* Fade to next section */}
+        {/* Transition Overlay */}
         <motion.div 
           style={{ opacity: overlayOpacity }}
-          className="absolute inset-0 w-full h-full bg-sand-dark pointer-events-none z-30"
+          className="absolute inset-0 w-full h-full bg-[#0a0908] pointer-events-none z-50"
         />
 
       </motion.div>

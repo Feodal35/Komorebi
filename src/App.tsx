@@ -17,11 +17,13 @@ import { Sanctuary } from './components/Sanctuary';
 import { Quote } from './components/Quote';
 import { Footer } from './components/Footer';
 
+import { Preloader } from './components/Preloader';
+
 export default function App() {
   const mouseX = useMotionValue(0);
   const mouseY = useMotionValue(0);
 
-  const springConfig = { damping: 25, stiffness: 150 };
+  const springConfig = { damping: 30, stiffness: 100 };
   const smoothX = useSpring(mouseX, springConfig);
   const smoothY = useSpring(mouseY, springConfig);
 
@@ -37,15 +39,21 @@ export default function App() {
 
   return (
     <SmoothScroll>
-      <div className="bg-grain fixed inset-0 z-[9999] pointer-events-none" />
+      <Preloader />
       
-      {/* Ambient Mouse Glow */}
+      {/* Global Cinematic Atmosphere Overlay */}
+      <div className="fixed inset-0 z-[9999] pointer-events-none">
+        <div className="absolute inset-0 bg-grain opacity-[0.04] mix-blend-overlay" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#0a0908]/20 via-transparent to-[#0a0908]/20 pointer-events-none" />
+      </div>
+      
+      {/* Dynamic Ambient Mouse Presence */}
       <motion.div 
         style={{
           left: smoothX,
           top: smoothY,
         }}
-        className="fixed w-[600px] h-[600px] -ml-[300px] -mt-[300px] rounded-full bg-gold/5 blur-[120px] pointer-events-none z-0 mix-blend-soft-light"
+        className="fixed w-[800px] h-[800px] -ml-[400px] -mt-[400px] rounded-full bg-gold/[0.04] blur-[150px] pointer-events-none z-0 mix-blend-plus-lighter"
       />
 
       <Nav />
