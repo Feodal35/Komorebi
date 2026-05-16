@@ -29,28 +29,34 @@ export function Nav() {
       <motion.header 
         initial={{ opacity: 0, y: -20 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
-        className="fixed top-0 left-0 right-0 z-40 flex items-center justify-between px-8 py-6 mix-blend-difference text-white"
+        transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
+        className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 md:px-12 py-8 mix-blend-difference text-white pointer-events-none"
       >
-        <div className="text-2xl font-serif tracking-wide">
-          Komorebi Roast
+        <div className="text-xl md:text-2xl font-serif tracking-tight flex items-center gap-3 pointer-events-auto cursor-pointer">
+          <div className="w-8 h-8 rounded-full border border-gold/40 flex items-center justify-center text-[10px] font-sans tracking-tighter">KR</div>
+          <span className="hidden sm:inline">Komorebi Roast</span>
         </div>
         
-        <nav className="hidden md:flex items-center gap-12 text-[11px] uppercase tracking-widest font-medium">
+        <nav className="hidden md:flex items-center gap-16 text-[9px] uppercase tracking-[0.4em] font-medium pointer-events-auto">
           {navItems.map((item) => (
             <a 
               key={item.name} 
               href={item.href} 
               onClick={handleScroll}
-              className="hover:opacity-60 transition-opacity"
+              className="relative group transition-opacity overflow-hidden py-1"
             >
-              {item.name}
+              <span className="block transition-transform duration-500 group-hover:-translate-y-full">{item.name}</span>
+              <span className="absolute top-full left-0 block transition-transform duration-500 group-hover:-translate-y-full text-gold">{item.name}</span>
             </a>
           ))}
         </nav>
         
-        <button onClick={() => setIsCartOpen(true)} className="hover:opacity-60 transition-opacity">
-          <ShoppingBag className="w-5 h-5 stroke-[1.5]" />
+        <button 
+          onClick={() => setIsCartOpen(true)} 
+          className="hover:text-gold transition-colors pointer-events-auto relative"
+        >
+          <ShoppingBag className="w-5 h-5 stroke-[1.2]" />
+          <span className="absolute -top-1 -right-1 w-2 h-2 bg-gold rounded-full" />
         </button>
       </motion.header>
 

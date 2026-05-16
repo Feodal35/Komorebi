@@ -40,53 +40,36 @@ export function Hero() {
         <div className="absolute bottom-10 left-10 w-[50vw] h-[50vw] bg-espresso/50 blur-[150px] rounded-full pointer-events-none z-0" />
 
         {/* Floating Typography Sequence */}
-        <div className="absolute inset-0 z-10 flex flex-col items-center justify-center pointer-events-none mt-20">
-          <div className="overflow-hidden w-full flex justify-center">
-            <motion.h1 
-              style={{ x: titleLeftX }}
-              className="text-[15vw] sm:text-[18vw] md:text-[22vw] font-serif text-ink-light leading-[0.7] tracking-tighter whitespace-nowrap drop-shadow-2xl"
+          <div className="relative mb-12">
+            <h1 
+              className="text-[18vw] md:text-[14vw] font-serif text-ink-light leading-[0.75] tracking-[-0.04em] flex flex-col md:flex-row items-center justify-center mix-blend-difference"
             >
               <motion.span 
-                initial={{ y: "120%", rotate: 10, filter: 'blur(20px)' }}
+                initial={{ y: "100%", rotate: 5, filter: 'blur(20px)' }}
                 animate={{ y: 0, rotate: 0, filter: 'blur(0px)' }}
-                transition={{ duration: 1.8, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
+                transition={{ duration: 2, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
                 className="block origin-bottom-left"
               >
                 Komo
               </motion.span>
-            </motion.h1>
-          </div>
-          
-          <div className="overflow-hidden w-full flex justify-center flex-row items-center gap-4 md:gap-10 -mt-2 md:-mt-8">
-            <motion.div 
-               style={{ opacity: elementsOpacity }}
-               initial={{ scaleX: 0 }} 
-               animate={{ scaleX: 1 }} 
-               transition={{ duration: 1.5, delay: 1, ease: [0.16, 1, 0.3, 1] }} 
-               className="w-16 md:w-48 h-[1px] md:h-[2px] bg-gold origin-left" 
-            />
-            <motion.h1 
-              style={{ x: titleRightX }}
-              className="text-[15vw] sm:text-[18vw] md:text-[22vw] font-serif text-gold leading-[0.7] tracking-tighter whitespace-nowrap italic font-light drop-shadow-2xl"
-            >
               <motion.span 
-                initial={{ y: "120%", rotate: -10, filter: 'blur(20px)' }}
+                initial={{ y: "100%", rotate: -5, filter: 'blur(20px)' }}
                 animate={{ y: 0, rotate: 0, filter: 'blur(0px)' }}
-                transition={{ duration: 1.8, ease: [0.16, 1, 0.3, 1], delay: 0.3 }}
-                className="block origin-bottom-right"
+                transition={{ duration: 2.2, ease: [0.16, 1, 0.3, 1], delay: 0.3 }}
+                className="block text-gold italic font-light origin-bottom-right md:-ml-[2vw] drop-shadow-[0_0_50px_rgba(197,163,107,0.3)]"
               >
                 rebi
               </motion.span>
-            </motion.h1>
+            </h1>
+            
             <motion.div 
                style={{ opacity: elementsOpacity }}
                initial={{ scaleX: 0 }} 
                animate={{ scaleX: 1 }} 
-               transition={{ duration: 1.5, delay: 1, ease: [0.16, 1, 0.3, 1] }} 
-               className="w-16 md:w-48 h-[1px] md:h-[2px] bg-gold origin-right" 
+               transition={{ duration: 2, delay: 1, ease: [0.16, 1, 0.3, 1] }} 
+               className="absolute -bottom-6 left-1/2 -translate-x-1/2 w-48 h-[1px] bg-gradient-to-r from-transparent via-gold to-transparent" 
             />
           </div>
-        </div>
 
         {/* Overlay Content */}
         <motion.div 
