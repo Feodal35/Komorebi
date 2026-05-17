@@ -75,22 +75,22 @@ export function Origin() {
         {/* Narrative Flow */}
         <div className="absolute inset-0 z-20 flex flex-col justify-center px-6 md:px-24">
           
-          <div className="absolute top-32 left-6 md:left-24 flex items-center gap-6">
-             <div className="w-12 h-[1px] bg-gold/40" />
-             <p className="text-[10px] md:text-xs uppercase tracking-[0.5em] font-bold text-gold">Origin Chronicles / 01</p>
+          <div className="absolute top-32 left-6 md:left-24 flex items-center gap-12">
+             <div className="w-16 h-[1px] bg-gold/30" />
+             <p className="text-[10px] md:text-xs uppercase tracking-[0.6em] font-bold text-gold/60">Köken Günceleri / 01</p>
           </div>
 
-          <div className="relative w-full max-w-5xl mx-auto h-[45vh]">
+          <div className="relative w-full max-w-6xl mx-auto h-[50vh]">
             
             {/* Story 1: Elevation */}
             <motion.div 
               style={{ opacity: text1Opacity, y: text1Y, filter: text1Blur }} 
               className="absolute inset-0 flex flex-col justify-center"
             >
-              <h2 className="text-[14vw] md:text-[9vw] font-serif text-ink leading-[0.8] tracking-tightest mb-12">
-                Born in <br/><span className="text-gold italic font-light drop-shadow-[0_0_60px_rgba(197,163,107,0.4)]">High Altitudes.</span>
+              <h2 className="text-[14vw] md:text-[10vw] font-serif text-ink leading-[0.75] tracking-tightest mb-16">
+                Yüksek <br/><span className="text-gold italic font-light drop-shadow-[0_0_80px_rgba(197,163,107,0.5)]">İrtifada Doğar.</span>
               </h2>
-              <p className="text-sm md:text-xl text-ink-light/40 font-light max-w-md leading-relaxed italic border-l border-gold/20 pl-8">
+              <p className="text-sm md:text-xl text-ink-light/30 font-light max-w-md leading-relaxed italic border-l border-gold/10 pl-12">
                 "Yolculuğumuz kavurma makinesinde değil, 1,850 metrede, sönmüş volkanik yamaçların sessiz sisinde başlar."
               </p>
             </motion.div>
@@ -100,10 +100,10 @@ export function Origin() {
               style={{ opacity: text2Opacity, y: text2Y, filter: text2Blur }} 
               className="absolute inset-0 flex flex-col justify-center items-end text-right"
             >
-              <h2 className="text-[14vw] md:text-[9vw] font-serif text-ink leading-[0.8] tracking-tightest mb-12">
-                Selected <br/><span className="text-gold italic font-light drop-shadow-[0_0_60px_rgba(197,163,107,0.4)]">By Hand.</span>
+              <h2 className="text-[14vw] md:text-[10vw] font-serif text-ink leading-[0.75] tracking-tightest mb-16">
+                Elle <br/><span className="text-gold italic font-light drop-shadow-[0_0_80px_rgba(197,163,107,0.5)]">Seçilir.</span>
               </h2>
-              <p className="text-sm md:text-xl text-ink-light/40 font-light max-w-md leading-relaxed italic border-r border-gold/20 pr-8">
+              <p className="text-sm md:text-xl text-ink-light/30 font-light max-w-md leading-relaxed italic border-r border-gold/10 pr-12">
                 "Yalnızca en olgun kirazlar tek tek seçilir. Makine yok, acele yok. İnsan eliyle, doğanın fısıldadığı hızda."
               </p>
             </motion.div>
@@ -113,26 +113,25 @@ export function Origin() {
               style={{ opacity: text3Opacity, y: text3Y, filter: text3Blur }} 
               className="absolute inset-0 flex flex-col justify-center"
             >
-               <div className="space-y-12">
-                 <h2 className="text-[12vw] md:text-[8vw] font-serif text-ink leading-[0.8] tracking-tightest">
-                   Blessed <br/><span className="text-gold italic font-light drop-shadow-[0_0_60px_rgba(197,163,107,0.4)]">By Smoke.</span>
+               <div className="space-y-16">
+                 <h2 className="text-[14vw] md:text-[10vw] font-serif text-ink leading-[0.75] tracking-tightest">
+                   Dumanla <br/><span className="text-gold italic font-light drop-shadow-[0_0_80px_rgba(197,163,107,0.5)]">Kutsanır.</span>
                  </h2>
-                 <p className="text-sm md:text-xl text-ink-light/40 font-light max-w-lg leading-relaxed italic">
+                 <p className="text-sm md:text-xl text-ink-light/30 font-light max-w-2xl leading-relaxed italic">
                    "Güneş altında kuruyan çekirdekler, hassas ateşin şefkatiyle ruhunu bulur. Her parti, kendi kaderini yazar."
                  </p>
-                 <div className="flex gap-16 pt-8">
-                   <div className="space-y-2">
-                     <p className="text-[9px] uppercase font-bold text-gold/40 tracking-[0.4em]">Elevation</p>
-                     <p className="text-4xl font-serif text-ink">1,850m</p>
+                 <div className="flex gap-24 pt-12">
+                   <div className="space-y-4">
+                     <p className="text-[10px] uppercase font-bold text-gold/30 tracking-[0.5em]">Rakım</p>
+                     <p className="text-5xl font-serif text-ink italic leading-none">1,850m</p>
                    </div>
-                   <div className="space-y-2">
-                     <p className="text-[9px] uppercase font-bold text-gold/40 tracking-[0.4em]">Process</p>
-                     <p className="text-4xl font-serif text-ink">Natural</p>
+                   <div className="space-y-4">
+                     <p className="text-[10px] uppercase font-bold text-gold/30 tracking-[0.5em]">İşleme</p>
+                     <p className="text-5xl font-serif text-ink italic leading-none">Doğal</p>
                    </div>
                  </div>
                </div>
             </motion.div>
-
           </div>
         </div>
       </div>

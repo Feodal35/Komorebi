@@ -25,7 +25,7 @@ export function Sanctuary() {
                className="flex items-center gap-6 mb-12"
             >
                <div className="w-12 h-[1px] bg-gold/40" />
-               <span className="text-[10px] md:text-xs uppercase tracking-[0.5em] font-bold text-gold">The Sanctuary</span>
+               <span className="text-[10px] md:text-xs uppercase tracking-[0.5em] font-bold text-gold">Sığınak / Sanctuary</span>
             </motion.div>
             
             <motion.h2 
@@ -35,7 +35,7 @@ export function Sanctuary() {
               transition={{ duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
               className="text-[14vw] md:text-[8vw] font-serif text-ink leading-[0.8] mb-12 tracking-tightest"
             >
-              Quietness <br/><span className="italic font-light text-gold text-[10vw] md:text-[6vw] drop-shadow-[0_0_50px_rgba(197,163,107,0.3)]">Manifested.</span>
+              Sessizliğin <br/><span className="italic font-light text-gold text-[10vw] md:text-[6vw] drop-shadow-[0_0_50px_rgba(197,163,107,0.3)]">Tezahürü.</span>
             </motion.h2>
             
             <motion.p 
@@ -56,15 +56,15 @@ export function Sanctuary() {
             >
               <img 
                 src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=1600" 
-                alt="Café interior" 
+                alt="Kafe iç mekan" 
                 className="w-full h-full object-cover scale-110 filter brightness-[0.6] contrast-[1.1] transition-all duration-1000 group-hover:scale-100 group-hover:brightness-[0.8]"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
             </motion.div>
             
             <div className="absolute -bottom-12 -left-12 bg-[#0a0908] p-10 shadow-2xl border border-white/5 hidden md:block z-30">
-               <span className="block text-[9px] tracking-[0.4em] uppercase mb-4 text-gold/60 font-bold">Concept No. 01</span>
-               <p className="text-3xl font-serif text-ink italic">The Interior Ma</p>
+               <span className="block text-[9px] tracking-[0.4em] uppercase mb-4 text-gold/60 font-bold">Konsept No. 01</span>
+               <p className="text-3xl font-serif text-ink italic">İçsel Ma</p>
             </div>
           </div>
 
@@ -77,7 +77,7 @@ export function Sanctuary() {
            >
              <img 
                src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&q=80&w=1200" 
-               alt="Quiet corner" 
+               alt="Sessiz köşe" 
                className="w-full h-full object-cover filter brightness-[0.35] contrast-[1.4] saturate-[0.6]"
              />
              <div className="absolute inset-0 bg-gradient-to-tr from-black/80 via-transparent to-transparent opacity-60" />
@@ -93,9 +93,9 @@ export function Sanctuary() {
              className="absolute md:top-1/4 left-0 md:left-[5%] w-full md:w-[75%] z-20 pointer-events-none mix-blend-difference"
            >
              <h3 className="text-[18vw] md:text-[10vw] font-serif leading-[0.75] tracking-tightest drop-shadow-2xl text-ink-light">
-               <span className="block italic text-gold font-light">Ethereal</span>
-               <span className="block md:ml-[15%]">Sanctuary</span>
-               <span className="block italic text-gold font-light md:ml-[5%]">Experience.</span>
+               <span className="block italic text-gold font-light">Eterik</span>
+               <span className="block md:ml-[15%]">Sığınak</span>
+               <span className="block italic text-gold font-light md:ml-[5%]">Deneyimi.</span>
              </h3>
            </motion.div>
         </div>
@@ -117,7 +117,7 @@ export function Sanctuary() {
             }}
             className="group relative px-16 py-7 border border-gold/20 backdrop-blur-md overflow-hidden bg-espresso shadow-cinematic transition-all duration-700 hover:border-gold/60 inline-block"
           >
-            <span className="relative z-10 text-[10px] md:text-[12px] uppercase tracking-[0.5em] text-ink-light font-bold">Our Location</span>
+            <span className="relative z-10 text-[10px] md:text-[12px] uppercase tracking-[0.5em] text-ink-light font-bold">Lokasyonumuz</span>
             <div className="absolute inset-0 bg-gold/10 scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-1000 ease-out z-0" />
           </a>
         </motion.div>

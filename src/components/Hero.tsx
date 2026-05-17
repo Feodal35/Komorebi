@@ -90,7 +90,7 @@ export function Hero() {
               transition={{ duration: 1.5, delay: 1.6, ease: [0.16, 1, 0.3, 1] }}
               className="text-[10px] md:text-[13px] uppercase tracking-[0.5em] text-gold font-bold"
             >
-              Crafted in Silence
+              Sessizlikte İşlendi
             </motion.p>
           </div>
           
@@ -100,7 +100,7 @@ export function Hero() {
              transition={{ duration: 2, delay: 2 }}
              className="text-xs md:text-lg text-ink-light/40 font-light leading-relaxed mb-16 italic"
            >
-             "Every bean begins a journey. Every cup holds a ritual."
+             "Her çekirdek bir yolculuğa başlar. Her fincan bir ritüel saklar."
            </motion.p>
 
            <motion.a 
@@ -112,10 +112,10 @@ export function Hero() {
                e.preventDefault();
                document.getElementById('collection')?.scrollIntoView({ behavior: 'smooth' });
              }}
-             className="group relative px-14 py-6 border border-gold/20 backdrop-blur-md overflow-hidden bg-espresso shadow-cinematic transition-all duration-700 hover:border-gold/60"
+             className="group relative px-14 py-6 border border-gold/10 backdrop-blur-md overflow-hidden bg-white/[0.02] shadow-[0_30px_60px_-15px_rgba(0,0,0,0.5)] transition-all duration-700 hover:border-gold/40"
            >
-             <span className="relative z-10 text-[9px] md:text-[11px] uppercase tracking-[0.4em] text-ink-light font-bold">Discover The Alchemy</span>
-             <div className="absolute inset-0 bg-gold/10 scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-1000 ease-out z-0" />
+             <span className="relative z-10 text-[9px] md:text-[11px] uppercase tracking-[0.5em] text-ink-light/80 font-bold group-hover:text-gold transition-colors duration-700">Koleksiyonu Keşfet</span>
+             <div className="absolute inset-0 bg-gold/[0.03] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-1000 ease-out z-0" />
            </motion.a>
         </motion.div>
 
@@ -125,16 +125,16 @@ export function Hero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 2.8, duration: 1.5 }}
-          className="absolute bottom-16 left-1/2 -translate-x-1/2 flex flex-col items-center gap-6 z-40"
+          className="absolute bottom-16 left-1/2 -translate-x-1/2 flex flex-col items-center gap-8 z-40"
         >
-          <span className="text-[9px] uppercase tracking-[0.5em] text-gold/30 font-bold">Scroll Down</span>
-          <div className="relative w-[1px] h-20 bg-white/5 overflow-hidden">
+          <div className="relative w-[1px] h-24 bg-white/[0.05] overflow-hidden">
              <motion.div 
                animate={{ y: ["-100%", "100%"] }}
-               transition={{ duration: 2.5, repeat: Infinity, ease: "easeInOut" }}
-               className="w-full h-1/2 bg-gold shadow-[0_0_10px_gold]"
+               transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
+               className="w-full h-1/2 bg-gradient-to-b from-transparent via-gold to-transparent"
              />
           </div>
+          <span className="text-[8px] uppercase tracking-[0.6em] text-gold/20 font-bold">Derinliklere İn</span>
         </motion.div>
       </div>
     </section>

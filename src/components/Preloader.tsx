@@ -33,7 +33,7 @@ export function Preloader() {
             animate={{ opacity: 0.03 }}
             className="absolute text-[40vw] font-serif leading-none text-ink-light pointer-events-none select-none"
           >
-            ROAST
+            KAVRUM
           </motion.h2>
 
           <div className="relative flex flex-col items-center">
@@ -55,7 +55,7 @@ export function Preloader() {
             </div>
 
             <div className="flex justify-between w-64">
-               <span className="text-[10px] tracking-[0.4em] uppercase text-gold/40 font-bold">Initiating Ritual</span>
+               <span className="text-[10px] tracking-[0.4em] uppercase text-gold/40 font-bold">Ritüel Başlatılıyor</span>
                <span className="text-[10px] tracking-[0.4em] uppercase text-gold font-bold">{progress}%</span>
             </div>
           </div>

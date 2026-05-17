@@ -19,28 +19,28 @@ export function Quote() {
         initial={{ opacity: 0, y: 50, filter: 'blur(20px)' }}
         whileInView={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
         viewport={{ once: true, margin: "-100px" }}
-        transition={{ duration: 2, ease: [0.16, 1, 0.3, 1] }}
+        transition={{ duration: 2.5, ease: [0.16, 1, 0.3, 1] }}
         className="max-w-6xl text-center relative z-10"
       >
-        <span className="text-[10px] md:text-xs tracking-[0.6em] uppercase text-gold font-bold mb-16 block">Manifesto</span>
+        <span className="text-[10px] md:text-xs tracking-[0.8em] uppercase text-gold/40 font-bold mb-20 block">Manifesto</span>
         
-        <h2 className="text-[10vw] md:text-[6.5vw] font-serif text-ink-light leading-[0.8] tracking-tightest mb-16 px-4">
-          <span className="block opacity-60">Every bean begins a</span>
-          <span className="block text-gold italic font-light drop-shadow-[0_0_50px_rgba(197,163,107,0.4)]">Journey.</span>
+        <h2 className="text-[12vw] md:text-[6vw] font-serif text-ink leading-[0.75] tracking-tightest mb-20 px-4">
+          <span className="block opacity-40">Her çekirdek bir</span>
+          <span className="block text-gold italic font-light drop-shadow-[0_0_80px_rgba(197,163,107,0.5)]">Kutsal Yolculuktur.</span>
         </h2>
 
-        <p className="text-sm md:text-xl text-ink-light/40 font-light max-w-2xl mx-auto leading-relaxed border-t border-white/5 pt-16">
+        <p className="text-sm md:text-2xl text-ink-light/20 font-light max-w-3xl mx-auto leading-relaxed border-t border-white/[0.03] pt-20 italic">
           "Kahve sadece bir içecek değil, dünyanın durduğu ve ışığın yapraklar arasından süzülerek ruhunuza dokunduğu o sessiz ritüeldir."
         </p>
 
-        <div className="flex flex-col items-center gap-12 mt-24">
+        <div className="flex flex-col items-center gap-16 mt-32">
           <motion.div 
-             animate={{ scale: [1, 1.1, 1] }}
-             transition={{ repeat: Infinity, duration: 4 }}
-             className="w-24 h-24 border border-gold/20 rounded-full flex items-center justify-center relative"
+             animate={{ scale: [1, 1.05, 1], opacity: [0.3, 0.6, 0.3] }}
+             transition={{ repeat: Infinity, duration: 6, ease: "easeInOut" }}
+             className="w-32 h-32 border border-gold/10 rounded-full flex items-center justify-center relative"
           >
-             <div className="absolute inset-0 bg-gold/5 blur-xl rounded-full" />
-             <span className="text-gold font-serif text-4xl italic">K</span>
+             <div className="absolute inset-0 bg-gold/[0.02] blur-2xl rounded-full" />
+             <span className="text-gold/40 font-serif text-5xl italic font-light">K</span>
           </motion.div>
         </div>
       </motion.div>

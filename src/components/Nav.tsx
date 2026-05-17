@@ -37,7 +37,7 @@ export function Nav() {
           <span className="hidden sm:inline">Komorebi Roast</span>
         </div>
         
-        <nav className="hidden md:flex items-center gap-16 text-[9px] uppercase tracking-[0.4em] font-medium pointer-events-auto">
+        <nav className="hidden md:flex items-center gap-16 text-[10px] uppercase tracking-[0.5em] font-semibold pointer-events-auto">
           {navItems.map((item) => (
             <a 
               key={item.name} 
@@ -45,18 +45,18 @@ export function Nav() {
               onClick={handleScroll}
               className="relative group transition-opacity overflow-hidden py-1"
             >
-              <span className="block transition-transform duration-500 group-hover:-translate-y-full">{item.name}</span>
-              <span className="absolute top-full left-0 block transition-transform duration-500 group-hover:-translate-y-full text-gold">{item.name}</span>
+              <span className="block transition-transform duration-700 ease-[0.16,1,0.3,1] group-hover:-translate-y-full opacity-60 group-hover:opacity-100">{item.name}</span>
+              <span className="absolute top-full left-0 block transition-transform duration-700 ease-[0.16,1,0.3,1] group-hover:-translate-y-full text-gold">{item.name}</span>
             </a>
           ))}
         </nav>
         
         <button 
           onClick={() => setIsCartOpen(true)} 
-          className="hover:text-gold transition-colors pointer-events-auto relative"
+          className="hover:text-gold transition-all duration-500 pointer-events-auto relative group"
         >
-          <ShoppingBag className="w-5 h-5 stroke-[1.2]" />
-          <span className="absolute -top-1 -right-1 w-2 h-2 bg-gold rounded-full" />
+          <ShoppingBag className="w-5 h-5 stroke-[1] group-hover:stroke-[1.5] transition-all" />
+          <span className="absolute -top-1 -right-1 w-1.5 h-1.5 bg-gold rounded-full shadow-[0_0_10px_rgba(197,163,107,0.5)]" />
         </button>
       </motion.header>
 
@@ -68,35 +68,43 @@ export function Nav() {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               onClick={() => setIsCartOpen(false)}
-              className="fixed inset-0 bg-black/40 backdrop-blur-sm z-50"
+              className="fixed inset-0 bg-black/40 backdrop-blur-sm z-50 px-0"
             />
             <motion.div
               initial={{ x: '100%' }}
               animate={{ x: 0 }}
               exit={{ x: '100%' }}
-              transition={{ type: 'spring', damping: 25, stiffness: 200 }}
-              className="fixed top-0 right-0 h-full w-full max-w-sm bg-sand-dark shadow-2xl z-50 flex flex-col"
+              transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
+              className="fixed top-0 right-0 h-full w-full max-w-md bg-[#0a0908] shadow-[0_0_100px_rgba(0,0,0,1)] z-50 flex flex-col border-l border-white/[0.05]"
             >
-              <div className="p-8 flex items-center justify-between border-b border-ink/10">
-                <h2 className="font-serif text-2xl text-ink">Sepetiniz</h2>
+              <div className="p-12 flex items-center justify-between border-b border-white/[0.03]">
+                <h2 className="font-serif text-3xl text-ink italic">Seçiminiz</h2>
                 <button 
                   onClick={() => setIsCartOpen(false)}
-                  className="text-ink/60 hover:text-ink transition-colors"
+                  className="text-gold/40 hover:text-gold transition-colors p-2"
                 >
-                  <X className="w-6 h-6" />
+                  <X className="w-5 h-5 stroke-[1.5]" />
                 </button>
               </div>
-              <div className="flex-1 p-8 flex flex-col items-center justify-center text-center">
-                <ShoppingBag className="w-12 h-12 stroke-[1] text-ink/20 mb-6" />
-                <p className="font-serif text-xl text-ink mb-2">Sepetiniz şu an boş.</p>
-                <p className="text-sm text-ink/60 font-light mb-8">
-                  Koleksiyonumuzu keşfedin ve sizin için en uygun profili bulun.
+              <div className="flex-1 p-12 flex flex-col items-center justify-center text-center">
+                <div className="w-24 h-24 rounded-full border border-gold/10 flex items-center justify-center mb-10 relative">
+                    <ShoppingBag className="w-8 h-8 stroke-[1] text-gold/30" />
+                    <motion.div 
+                      animate={{ rotate: 360 }}
+                      transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
+                      className="absolute -inset-2 border border-dashed border-gold/10 rounded-full"
+                    />
+                </div>
+                <p className="font-serif text-2xl text-ink mb-4 italic">Henüz Bir Seçim Yapılmadı</p>
+                <p className="text-[13px] text-ink-light/20 font-light mb-12 leading-relaxed max-w-[240px]">
+                  "Sessizlikte demlenmiş bir seçim henüz yapılmadı. Koleksiyonumuzu keşfedin."
                 </p>
                 <button 
                   onClick={() => setIsCartOpen(false)}
-                  className="border border-ink/40 px-8 py-3 text-[10px] tracking-widest uppercase text-ink hover:bg-ink hover:text-sand transition-all duration-300"
+                  className="group relative px-12 py-5 border border-gold/20 overflow-hidden transition-all duration-700 hover:border-gold"
                 >
-                  Alışverişe Başla
+                  <span className="relative z-10 text-[10px] tracking-[0.5em] uppercase text-ink-light font-bold">Ritüelleri Keşfet</span>
+                  <div className="absolute inset-0 bg-gold/5 translate-y-full group-hover:translate-y-0 transition-transform duration-700 ease-[0.16,1,0.3,1]" />
                 </button>
               </div>
             </motion.div>

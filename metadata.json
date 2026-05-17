@@ -1,6 +1,8 @@
 {
   "name": "Komorebi Roast",
-  "description": "Premium handcrafted Japanese coffee brand digital experience.",
+  "description": "Zanaat ve ritüelin buluştuğu premium Japon kahve deneyimi.",
   "requestFramePermissions": [],
-  "majorCapabilities": []
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }

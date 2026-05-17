@@ -101,10 +101,10 @@ export function SignatureVisual() {
           className="absolute inset-0 flex flex-col items-center justify-center z-30 text-center pointer-events-none px-6"
         >
           <div className="bg-[#0a0908]/60 backdrop-blur-3xl px-12 py-20 border border-white/10 rounded-full flex flex-col items-center justify-center aspect-square w-[100vw] sm:w-[90vw] md:w-[50vw] max-w-[600px] shadow-[0_100px_100px_-50px_rgba(0,0,0,0.8)] border-t border-white/20">
-             <span className="text-[10px] sm:text-[12px] uppercase tracking-[0.6em] font-bold text-gold mb-12 opacity-80">Phase I: The Origin</span>
+             <span className="text-[10px] sm:text-[12px] uppercase tracking-[0.6em] font-bold text-gold mb-12 opacity-80">Aşama I: Köken</span>
              <h2 className="text-[14vw] md:text-[7vw] font-serif text-ink leading-[0.8] tracking-tightest">
-               Silence <br/>
-               <span className="italic font-light text-gold text-[16vw] md:text-[9vw] drop-shadow-[0_0_50px_rgba(197,163,107,0.4)]">Defined.</span>
+               Başkalaşım <br/>
+               <span className="italic font-light text-gold text-[16vw] md:text-[9vw] drop-shadow-[0_0_50px_rgba(197,163,107,0.4)]">Başladı.</span>
              </h2>
              <div className="w-16 h-[1px] bg-gold/40 mt-12" />
           </div>
@@ -116,10 +116,10 @@ export function SignatureVisual() {
           className="absolute inset-0 flex flex-col items-center justify-center z-30 text-center pointer-events-none px-6"
         >
           <div className="bg-[#0a0908]/60 backdrop-blur-3xl px-12 py-20 border border-white/10 rounded-full flex flex-col items-center justify-center aspect-square w-[100vw] sm:w-[90vw] md:w-[50vw] max-w-[600px] shadow-[0_100px_100px_-50px_rgba(0,0,0,0.8)] border-t border-white/20">
-            <span className="text-[10px] sm:text-[12px] uppercase tracking-[0.6em] font-bold text-gold mb-12 opacity-80">Phase II: The Soul</span>
+            <span className="text-[10px] sm:text-[12px] uppercase tracking-[0.6em] font-bold text-gold mb-12 opacity-80">Aşama II: Ruh</span>
             <h2 className="text-[12vw] md:text-[6.5vw] font-serif text-ink leading-[0.8] tracking-tightest">
-               Crafted <br/>
-               <span className="italic font-light text-gold text-[15vw] md:text-[8.5vw] drop-shadow-[0_0_50px_rgba(197,163,107,0.4)]">By Fire.</span>
+               Ateşle <br/>
+               <span className="italic font-light text-gold text-[15vw] md:text-[8.5vw] drop-shadow-[0_0_50px_rgba(197,163,107,0.4)]">Kutsanmış.</span>
             </h2>
             <div className="w-16 h-[1px] bg-gold/40 mt-12" />
           </div>

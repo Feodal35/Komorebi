@@ -16,67 +16,67 @@ export function Footer() {
   };
 
   return (
-    <footer id="footer" className="bg-[#0a0908] pt-48 pb-16 px-8 text-ink relative overflow-hidden border-t border-white/5">
+    <footer id="footer" className="bg-[#0a0908] pt-64 pb-20 px-8 text-ink relative overflow-hidden border-t border-white/[0.03]">
       <div className="absolute inset-0 bg-grain opacity-[0.03] pointer-events-none" />
       
       <div className="container mx-auto max-w-7xl relative z-10">
-        <div className="flex flex-col lg:flex-row justify-between gap-24 mb-48">
+        <div className="flex flex-col lg:flex-row justify-between gap-32 mb-64">
           <div className="lg:w-1/3">
-            <h2 className="text-5xl md:text-6xl font-serif mb-12 tracking-tight text-ink leading-tight">
-              A Ritual <br/>
-              <span className="italic font-light text-gold">Worth Sharing</span>
+            <h2 className="text-5xl md:text-7xl font-serif mb-16 tracking-tightest text-ink leading-none">
+              Paylaşmaya <br/>
+              <span className="italic font-light text-gold drop-shadow-[0_0_50px_rgba(197,163,107,0.3)]">Değer Bir Ritüel.</span>
             </h2>
-            <div className="space-y-8">
-               <p className="text-xs md:text-sm text-ink-light/40 max-w-xs font-light leading-relaxed">
-                 Komorebi Roast, her çekirdeğin içindeki saklı estetiği arayanlar için sınırlı sayıda üretilen zanaat kahveleridir.
+            <div className="space-y-12">
+               <p className="text-[13px] md:text-sm text-ink-light/20 max-w-xs font-light leading-relaxed italic">
+                 "Komorebi Roast, her çekirdeğin içindeki saklı estetiği arayanlar için sınırlı sayıda üretilen zanaat kahveleridir."
                </p>
-               <div className="flex gap-4">
-                  <div className="w-10 h-10 rounded-full border border-gold/20 flex items-center justify-center text-[10px] text-gold hover:bg-gold hover:text-sand-dark transition-all duration-500 cursor-pointer">IG</div>
-                  <div className="w-10 h-10 rounded-full border border-gold/20 flex items-center justify-center text-[10px] text-gold hover:bg-gold hover:text-sand-dark transition-all duration-500 cursor-pointer">VM</div>
+               <div className="flex gap-8">
+                  <div className="w-12 h-12 rounded-full border border-gold/10 flex items-center justify-center text-[10px] text-gold/60 hover:bg-gold hover:text-sand-dark hover:border-gold transition-all duration-700 cursor-pointer shadow-[0_0_20px_rgba(0,0,0,0.5)]">IG</div>
+                  <div className="w-12 h-12 rounded-full border border-gold/10 flex items-center justify-center text-[10px] text-gold/60 hover:bg-gold hover:text-sand-dark hover:border-gold transition-all duration-700 cursor-pointer shadow-[0_0_20px_rgba(0,0,0,0.5)]">VM</div>
                </div>
             </div>
           </div>
 
-          <div className="lg:w-2/3 grid grid-cols-2 md:grid-cols-3 gap-16">
-            <div className="flex flex-col gap-8">
-              <h3 className="text-[10px] tracking-[0.5em] uppercase font-bold text-gold opacity-60">KEŞFET</h3>
-              <ul className="space-y-4">
-                <li><a href="#ritual" className="text-sm text-ink-light/40 hover:text-gold transition-colors font-light italic">Ritüel Günlüğü</a></li>
-                <li><a href="#collection" className="text-sm text-ink-light/40 hover:text-gold transition-colors font-light italic">Toptan Üretim</a></li>
-                <li><a href="#origin" className="text-sm text-ink-light/40 hover:text-gold transition-colors font-light italic">Köken Hikayeleri</a></li>
+          <div className="lg:w-2/3 grid grid-cols-2 md:grid-cols-3 gap-24">
+            <div className="flex flex-col gap-12">
+              <h3 className="text-[10px] tracking-[0.6em] uppercase font-bold text-gold/40">KEŞFET</h3>
+              <ul className="space-y-6">
+                <li><a href="#ritual" className="text-sm text-ink-light/20 hover:text-gold transition-all duration-500 font-light italic hover:pl-2">Ritüel Günlüğü</a></li>
+                <li><a href="#collection" className="text-sm text-ink-light/20 hover:text-gold transition-all duration-500 font-light italic hover:pl-2">Toptan Üretim</a></li>
+                <li><a href="#origin" className="text-sm text-ink-light/20 hover:text-gold transition-all duration-500 font-light italic hover:pl-2">Köken Hikayeleri</a></li>
               </ul>
             </div>
             
-            <div className="flex flex-col gap-8">
-              <h3 className="text-[10px] tracking-[0.5em] uppercase font-bold text-gold opacity-60">KURUMSAL</h3>
-              <ul className="space-y-4">
-                <li><a href="#" className="text-sm text-ink-light/40 hover:text-gold transition-colors font-light italic">Hakkımızda</a></li>
-                <li><a href="#" className="text-sm text-ink-light/40 hover:text-gold transition-colors font-light italic">Sürdürülebilirlik</a></li>
-                <li><a href="mailto:info@komorebiroast.com" className="text-sm text-ink-light/40 hover:text-gold transition-colors font-light italic">İletişim</a></li>
+            <div className="flex flex-col gap-12">
+              <h3 className="text-[10px] tracking-[0.6em] uppercase font-bold text-gold/40">KURUMSAL</h3>
+              <ul className="space-y-6">
+                <li><a href="#" className="text-sm text-ink-light/20 hover:text-gold transition-all duration-500 font-light italic hover:pl-2">Hakkımızda</a></li>
+                <li><a href="#" className="text-sm text-ink-light/20 hover:text-gold transition-all duration-500 font-light italic hover:pl-2">Sürdürülebilirlik</a></li>
+                <li><a href="mailto:info@komorebiroast.com" className="text-sm text-ink-light/20 hover:text-gold transition-all duration-500 font-light italic hover:pl-2">İletişim</a></li>
               </ul>
             </div>
 
             <div className="col-span-2 md:col-span-1">
-               <h3 className="text-[10px] tracking-[0.5em] uppercase font-bold text-gold opacity-60 mb-8">BÜLTEN</h3>
-               <div className="relative">
+               <h3 className="text-[10px] tracking-[0.6em] uppercase font-bold text-gold/40 mb-12">BÜLTEN</h3>
+               <div className="relative group">
                   <input 
                     type="email" 
                     placeholder="E-posta adresiniz" 
-                    className="w-full bg-transparent border-b border-gold/20 pb-4 text-sm font-light text-ink focus:border-gold outline-none transition-colors"
+                    className="w-full bg-transparent border-b border-gold/10 pb-6 text-sm font-light text-ink focus:border-gold outline-none transition-all duration-700 placeholder:text-ink-light/10"
                   />
-                  <button className="absolute right-0 bottom-4 text-gold hover:translate-x-2 transition-transform duration-500">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                  <button className="absolute right-0 bottom-6 text-gold/40 group-hover:text-gold group-hover:translate-x-2 transition-all duration-700">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
                   </button>
                </div>
             </div>
           </div>
         </div>
 
-        <div className="flex flex-col md:flex-row justify-between items-center pt-12 border-t border-white/5 text-[9px] uppercase tracking-[0.4em] text-ink-light/20">
-           <p>© 2026 Komorebi Roast — All rights reserved.</p>
-           <div className="flex gap-12 mt-6 md:mt-0">
-             <button onClick={() => openModal('privacy')} className="hover:text-gold transition-colors">GİZLİLİK</button>
-             <button onClick={() => openModal('terms')} className="hover:text-gold transition-colors">ŞARTLAR</button>
+        <div className="flex flex-col md:flex-row justify-between items-center pt-16 border-t border-white/[0.03] text-[9px] uppercase tracking-[0.5em] text-ink-light/10 font-bold">
+           <p>© 2026 Komorebi Roast — Artisanal Alchemy. [Tüm Hakları Saklıdır]</p>
+           <div className="flex gap-16 mt-8 md:mt-0">
+             <button onClick={() => openModal('privacy')} className="hover:text-gold/60 transition-colors duration-500">GİZLİLİK</button>
+             <button onClick={() => openModal('terms')} className="hover:text-gold/60 transition-colors duration-500">ŞARTLAR</button>
            </div>
         </div>
       </div>

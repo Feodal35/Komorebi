@@ -21,7 +21,7 @@ export function Substance() {
         style={{ y: useTransform(scrollYProgress, [0, 1], ['-30%', '30%']) }}
         className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full text-center pointer-events-none z-0 overflow-hidden opacity-[0.05]"
       >
-        <h2 className="text-[40vw] font-serif leading-[0.5] whitespace-nowrap text-ink-light tracking-tighter mask-radial">CRAFT</h2>
+        <h2 className="text-[40vw] font-serif leading-[0.5] whitespace-nowrap text-ink-light tracking-tighter mask-radial">ZANAAT</h2>
       </motion.div>
 
       <div className="container mx-auto px-6 relative z-10 w-full max-w-7xl">
@@ -86,11 +86,11 @@ export function Substance() {
             >
               <div className="flex items-center gap-4 mb-10 overflow-hidden">
                 <motion.div initial={{ x: -40 }} whileInView={{ x: 0 }} transition={{ duration: 1 }} className="w-12 h-[1px] bg-gold/40" />
-                <span className="text-[10px] uppercase tracking-[0.5em] text-gold font-semibold">The Method</span>
+                <span className="text-[10px] uppercase tracking-[0.5em] text-gold font-semibold">Yöntem / The Method</span>
               </div>
               <h2 className="text-6xl md:text-8xl font-serif text-ink leading-[0.85] mb-10 tracking-tightest">
-                Ritual <br/>
-                <span className="italic font-light text-gold-muted/80 text-[10vw] md:text-[6.5vw] mix-blend-plus-lighter">Defined</span>
+                Ritüel <br/>
+                <span className="italic font-light text-gold-muted/80 text-[10vw] md:text-[6.5vw] mix-blend-plus-lighter">Tanımlandı.</span>
               </h2>
               <p className="text-sm md:text-lg text-ink-light/50 leading-relaxed font-light mb-12 max-w-sm">
                 Kavurma sürecimiz, her çekirdeğin içindeki saklı hikayeyi ortaya çıkarmak için tasarlanan sessiz bir koreografidir. 
